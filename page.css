@@ -57,6 +57,7 @@
 
 .main {
     padding: 40px 20px;
+    background-color: #dbd5d5;
 }
 
 .content {
@@ -80,5 +81,12 @@
     background-color: #333;
     color: white;
     text-align: center;
-    padding: 15px;
+    padding: 35px;
+}
+
+.div {
+    margin: 0;
+    font-size: 14px;
+    color: #ea6675;
+   
 }
